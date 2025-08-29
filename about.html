@@ -299,6 +299,25 @@
             box-shadow: var(--gold-glow);
         }
         
+        /* Adana Kebab Tradition başlığı için özel beyaz renk */
+        h2:contains("Adana Kebab Tradition"),
+        h3:contains("Adana Kebab Tradition"),
+        .story-content h2:contains("Adana"),
+        .about-story h2:contains("Tradition"),
+        [data-lang-key*="kebab"],
+        [data-lang-key*="tradition"] {
+            color: #FFFFFF !important;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+        
+        /* Genel beyaz başlık stilleri - koyu arka planlarda */
+        .about-story h2,
+        .team-section h2,
+        .about-story .story-content h2 {
+            color: #FFFFFF !important;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
         @media (max-width: 968px) {
             .story-grid {
                 grid-template-columns: 1fr;
@@ -599,6 +618,24 @@
         scrollTopBtn?.addEventListener('click', () => {
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
+        
+        // Fix "Adana Kebab Tradition" text color to white
+        function makeAdanaKebabTraditionWhite() {
+            const allElements = document.querySelectorAll('*');
+            allElements.forEach(el => {
+                if (el.textContent && 
+                    (el.textContent.includes('Adana Kebab Tradition') ||
+                     (el.textContent.includes('Adana') && el.textContent.includes('Tradition') && el.textContent.includes('Kebab')))) {
+                    el.style.color = '#FFFFFF !important';
+                    el.style.textShadow = '2px 2px 4px rgba(0,0,0,0.8)';
+                }
+            });
+        }
+        
+        // Run immediately and after any dynamic content loads
+        makeAdanaKebabTraditionWhite();
+        setTimeout(makeAdanaKebabTraditionWhite, 1000);
+        setTimeout(makeAdanaKebabTraditionWhite, 3000);
 
     </script>
 </body>
