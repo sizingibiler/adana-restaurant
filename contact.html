@@ -156,7 +156,7 @@
         }
         
         .reservation-section {
-            background: #2C1810;  /* Koyu kahve arka plan - açık yazılar için */
+            background: linear-gradient(135deg, #2C1810 0%, #1C1C1C 100%);  /* Koyu gradient arka plan */
             border-radius: 30px;
             padding: 4rem;
             text-align: center;
@@ -164,6 +164,21 @@
             position: relative;
             overflow: hidden;
             border: 1px solid rgba(250, 242, 229, 0.1);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+        }
+        
+        .reservation-section h2 {
+            color: #FFFFFF !important;  /* Beyaz başlık */
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .reservation-section p {
+            color: #FAF2E5 !important;  /* Krem alt başlık */
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
         }
         
         .reservation-section::after {
@@ -193,8 +208,8 @@
         
         .btn-primary-fire {
             padding: 1.2rem 3rem;
-            background: var(--fire-gradient);
-            color: var(--white);
+            background: linear-gradient(135deg, #D4AF37 0%, #B8973F 100%);  /* Gold gradient */
+            color: #1C1C1C !important;  /* Koyu yazı gold buton üzerinde */
             text-decoration: none;
             font-weight: 700;
             font-size: 1.1rem;
@@ -205,11 +220,13 @@
             display: inline-flex;
             align-items: center;
             gap: 1rem;
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.4);
         }
         
         .btn-primary-fire:hover {
             transform: translateY(-3px);
-            box-shadow: var(--fire-glow);
+            box-shadow: 0 12px 35px rgba(212, 175, 55, 0.5);
+            background: linear-gradient(135deg, #F4E4BC 0%, #D4AF37 100%);
         }
         
         @media (max-width: 768px) {
