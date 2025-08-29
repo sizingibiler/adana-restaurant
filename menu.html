@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speisekarte - Adana Ocakbaşı</title>
+    <meta name="description" content="Entdecken Sie unsere vielfältige Speisekarte mit authentischen türkischen Gerichten">
+    
+    <!-- Premium Styles -->
+    <link rel="stylesheet" href="assets/css/premium-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+    
+    <style>
+        /* Menu Page Specific Styles */
+        .menu-hero {
+            background: linear-gradient(135deg, var(--color-charcoal) 0%, var(--color-dark-grey) 100%);
+            padding: 120px 0 60px;
+            text-align: center;
+        }
+        
+        .filter-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin: 3rem 0;
+        }
+        
+        .filter-btn {
+            padding: 0.8rem 2rem;
+            background: transparent;
+            border: 2px solid var(--color-spiced-gold);
+            color: var(--color-spiced-gold);
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .filter-btn:hover {
+            background: linear-gradient(135deg, rgba(234, 164, 33, 0.1), rgba(255, 140, 0, 0.1));
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(234, 164, 33, 0.2);
+        }
+        
+        .filter-btn.active {
+            background: var(--fire-gradient);
+            color: var(--white);
+            border-color: var(--color-terracotta);
+            transform: translateY(-2px);
+            box-shadow: var(--gold-glow);
+        }
+        
+        .current-category-title {
+            text-align: center;
+            margin: 2rem 0;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--color-spiced-gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .menu-image-container {
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto 4rem;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+            background: var(--color-dark-grey);
+            position: relative;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        #menu-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+            cursor: zoom-in;
+        }
+        
+        #menu-image.visible {
+            opacity: 1;
+        }
+        
+        .loading-spinner {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: none;
+        }
+        
+        .loading-spinner.active {
+            display: block;
+        }
+        
+        .pdf-download-section {
+            text-align: center;
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, rgba(234, 164, 33, 0.1), rgba(193, 68, 14, 0.05));
+            border-radius: 30px;
+            margin: 4rem 0;
+        }
+        
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.2rem 3rem;
+            background: var(--fire-gradient);
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 50px;
+            transition: all 0.4s ease;
+            box-shadow: 0 10px 30px rgba(234, 164, 33, 0.3);
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--fire-glow);
+        }
+        
+        /* Gallery view for "Alle Anzeigen" */
+        .menu-gallery-grid {
+            display: none;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .menu-gallery-grid.active {
+            display: grid;
+        }
+        
+        .menu-thumbnail {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            cursor: pointer;
+            background: var(--color-dark-grey);
+            transition: all 0.4s ease;
+            border: 1px solid rgba(234, 164, 33, 0.1);
+        }
+        
+        .menu-thumbnail:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--fire-glow);
+            border-color: var(--color-spiced-gold);
+        }
+        
+        .menu-thumbnail img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+        
+        .menu-thumbnail:hover img {
+            transform: scale(1.05);
+        }
+        
+        .menu-thumbnail-title {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+            padding: 1.5rem;
+            color: var(--white);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        /* Enhanced Lightbox */
+        .menu-lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.98);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+        
+        .menu-lightbox.active {
+            display: flex;
+            animation: fadeIn 0.3s ease;
+        }
+        
+        .menu-lightbox-content {
+            max-width: 95%;
+            max-height: 95vh;
+            position: relative;
+        }
+        
+        .menu-lightbox-content img {
+            max-width: 100%;
+            max-height: 95vh;
+            width: auto;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+        }
+        
+        .menu-lightbox-close {
+            position: absolute;
+            top: -50px;
+            right: 0;
+            color: var(--white);
+            font-size: 3rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .menu-lightbox-close:hover {
+            color: var(--color-spiced-gold);
+            transform: rotate(90deg);
+        }
+        
+        @media (max-width: 768px) {
+            .filter-buttons {
+                gap: 0.5rem;
+            }
+            
+            .filter-btn {
+                padding: 0.6rem 1.2rem;
+                font-size: 0.85rem;
+            }
+            
+            .menu-gallery-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .current-category-title {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Premium Navigation -->
+    <nav class="premium-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Adana Ocakbaşı</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Startseite</a></li>
+                <li><a href="about.html" class="nav-link">Über Uns</a></li>
+                <li><a href="menu.html" class="nav-link">Speisekarte</a></li>
+                <li><a href="gallery.html" class="nav-link">Galerie</a></li>
+                <li><a href="contact.html" class="nav-link">Kontakt</a></li>
+            </ul>
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="de">DE</button>
+                <button class="lang-btn" data-lang="tr">TR</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+            </div>
+            <div class="mobile-menu-toggle">
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Hero -->
+    <section class="menu-hero">
+        <div class="container">
+            <h1 class="hero-title">Speisekarte</h1>
+            <p class="hero-subtitle">Entdecken Sie unsere vielfältigen türkischen Spezialitäten</p>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section">
+        <div class="container">
+            <!-- Category Filter Buttons -->
+            <div id="menu-filters" class="filter-buttons"></div>
+
+            <!-- Current Category Title -->
+            <h2 id="current-category-title" class="current-category-title"></h2>
+
+            <!-- Single Menu Image Viewer -->
+            <div id="menu-image-viewer" class="menu-image-container">
+                <div class="loading-spinner" id="loading-spinner">
+                    <div class="spinner"></div>
+                </div>
+                <img id="menu-image" src="" alt="Menü Sayfası">
+            </div>
+
+            <!-- Gallery Grid for "Alle Anzeigen" -->
+            <div id="menu-gallery-grid" class="menu-gallery-grid"></div>
+
+            <!-- PDF Download Section -->
+            <div class="pdf-download-section animate-on-scroll">
+                <h2 class="section-title">Vollständige Speisekarte</h2>
+                <p class="section-subtitle">Laden Sie unsere komplette Speisekarte als PDF herunter</p>
+                <a href="assets/pdf/Adana_Speisekarte_230504_web.pdf" class="download-btn" download>
+                    <i class="fas fa-download"></i>
+                    <span>PDF Herunterladen</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="premium-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Adana Ocakbaşı</h3>
+                <p>Premium türkische Küche seit 2010</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Öffnungszeiten</h3>
+                <ul>
+                    <li>Mo-Do: 11:00 - 00:00</li>
+                    <li>Fr-Sa: 11:00 - 02:00</li>
+                    <li>So: 11:00 - 00:00</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Kontakt</h3>
+                <ul>
+                    <li>📍 G2 3-4, 68159 Mannheim</li>
+                    <li>📞 +49 (621) 401 646 46</li>
+                    <li>✉️ info@adana-restaurant.de</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Adana Ocakbaşı. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <div class="scroll-to-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Menu Lightbox -->
+    <div class="menu-lightbox" id="menuLightbox">
+        <div class="menu-lightbox-content">
+            <span class="menu-lightbox-close">&times;</span>
+            <img src="" alt="Menu Page" id="menuLightboxImage">
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Page Load
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('loader').classList.add('hidden');
+            }, 500);
+        });
+
+        // Interactive Menu System - Yeni Galeri Yapısı
+        document.addEventListener('DOMContentLoaded', () => {
+            const filtersContainer = document.getElementById('menu-filters');
+            const imageViewer = document.getElementById('menu-image-viewer');
+            const menuImage = document.getElementById('menu-image');
+            const galleryGrid = document.getElementById('menu-gallery-grid');
+            const categoryTitle = document.getElementById('current-category-title');
+            const loadingSpinner = document.getElementById('loading-spinner');
+            const lightbox = document.getElementById('menuLightbox');
+            const lightboxImage = document.getElementById('menuLightboxImage');
+            const imageBasePath = 'assets/pdf/';
+            let menuData = {};
+            let currentLang = localStorage.getItem('selectedLanguage') || 'de';
+
+            // Fetch menu data
+            fetch('data/menu_pages.json')
+                .then(response => response.json())
+                .then(data => {
+                    menuData = data;
+                    populateFilters();
+                    // Show all categories by default
+                    showGalleryView('alle');
+                })
+                .catch(error => {
+                    console.error('Error loading menu data:', error);
+                });
+
+            // Create filter buttons
+            function populateFilters() {
+                filtersContainer.innerHTML = '';
+                
+                // Add filter buttons from the filters array
+                if (menuData.filters) {
+                    menuData.filters.forEach(filter => {
+                        const button = document.createElement('button');
+                        button.className = 'filter-btn';
+                        if (filter.key === 'alle') {
+                            button.classList.add('active');
+                        }
+                        button.dataset.filter = filter.key;
+                        button.textContent = filter.name[currentLang];
+                        filtersContainer.appendChild(button);
+
+                        button.addEventListener('click', () => {
+                            // Update active state
+                            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                            button.classList.add('active');
+                            // Show filtered view
+                            showGalleryView(filter.key);
+                        });
+                    });
+                }
+            }
+
+            // Show gallery view with filtering
+            function showGalleryView(filterKey = 'alle') {
+                // Hide single image viewer
+                imageViewer.style.display = 'none';
+                
+                // Update category title
+                const currentFilter = menuData.filters.find(f => f.key === filterKey);
+                if (currentFilter) {
+                    categoryTitle.textContent = currentFilter.name[currentLang];
+                }
+                
+                // Clear and show gallery
+                galleryGrid.innerHTML = '';
+                galleryGrid.classList.add('active');
+                
+                // Add menu pages to gallery
+                if (menuData.pages) {
+                    menuData.pages.forEach(page => {
+                        // Check if page matches filter
+                        let shouldShow = filterKey === 'alle';
+                        
+                        if (!shouldShow && page.tags) {
+                            // Check for various filter matches
+                            if (filterKey === 'vorspeisen') {
+                                shouldShow = page.tags.includes('kalte_vorspeisen') || page.tags.includes('warme_vorspeisen');
+                            } else if (filterKey === 'doner_kebaps') {
+                                shouldShow = page.tags.includes('doner') || page.tags.includes('adana_kebaps');
+                            } else {
+                                shouldShow = page.tags.some(tag => tag.includes(filterKey));
+                            }
+                        }
+                        
+                        if (shouldShow) {
+                            const thumbnail = document.createElement('div');
+                            thumbnail.className = 'menu-thumbnail';
+                            thumbnail.innerHTML = `
+                                <img src="${imageBasePath}${page.image}" alt="${page.title[currentLang]}" loading="lazy">
+                                <div class="menu-thumbnail-title">${page.title[currentLang]}</div>
+                            `;
+                            
+                            thumbnail.addEventListener('click', () => {
+                                openLightbox(imageBasePath + page.image);
+                            });
+                            
+                            galleryGrid.appendChild(thumbnail);
+                        }
+                    });
+                }
+            }
+
+            // Lightbox functionality
+            menuImage.addEventListener('click', () => {
+                if (menuImage.src) {
+                    openLightbox(menuImage.src);
+                }
+            });
+
+            function openLightbox(src) {
+                lightboxImage.src = src;
+                lightbox.classList.add('active');
+            }
+
+            document.querySelector('.menu-lightbox-close')?.addEventListener('click', () => {
+                lightbox.classList.remove('active');
+            });
+
+            lightbox?.addEventListener('click', (e) => {
+                if (e.target === lightbox) {
+                    lightbox.classList.remove('active');
+                }
+            });
+
+            // Language switcher update
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    currentLang = btn.dataset.lang;
+                    populateFilters();
+                    
+                    // Update current category title
+                    const activeBtn = document.querySelector('.filter-btn.active');
+                    if (activeBtn) {
+                        const key = activeBtn.dataset.key;
+                        const category = menuData.categories.find(c => c.key === key);
+                        if (category) {
+                            categoryTitle.textContent = category.name[currentLang];
+                        }
+                    }
+                });
+            });
+
+            // Keyboard navigation
+            document.addEventListener('keydown', (e) => {
+                if (lightbox.classList.contains('active') && e.key === 'Escape') {
+                    lightbox.classList.remove('active');
+                }
+            });
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animated');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Scroll to top
+        const scrollTopBtn = document.getElementById('scrollTop');
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+
+        scrollTopBtn?.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+    </script>
+</body>
+</html>

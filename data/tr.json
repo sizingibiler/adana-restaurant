@@ -1,0 +1,113 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkımızda",
+    "menu": "Menü",
+    "gallery": "Galeri",
+    "contact": "İletişim",
+    "reservation": "Rezervasyon"
+  },
+  "hero": {
+    "title": "LEZZETİN VE GELENEĞİN BULUŞTUĞU YER",
+    "subtitle": "Mannheim'in kalbinde otantik Türk lezzetlerinin adresi.",
+    "button": "Rezervasyon Yap"
+  },
+  "about": {
+    "title": "Hakkımızda",
+    "heading": "Lezzetin ve mutluluğun tesadüf olmadığını biliyoruz",
+    "text": "Bu yüzden her bir yemeğimizi en taze malzemelerle, büyük bir özenle hazırlıyor ve eşsiz bir sunumla sizlere ulaştırıyoruz. İster bir öğle yemeği, ister özel bir akşam yemeği veya bir sonraki kutlamanız için olsun, Adana Ocakbaşı'nda her anınız bir lezzet şölenine dönüşür. Sizi bu seçkin ve samimi atmosferde ağırlamaktan ve Adana'nın otantik lezzetleriyle buluşturmaktan mutluluk duyarız. Sizi bekliyoruz, Adana Ocakbaşı Ekibiniz.",
+    "readmore": "Daha Fazla"
+  },
+  "features": {
+    "title": "Özelliklerimiz",
+    "items": {
+      "quality": {
+        "title": "Premium Kalite",
+        "desc": "%100 Helal sertifikalı et ve organik ürünler"
+      },
+      "atmosphere": {
+        "title": "Eşsiz Atmosfer",
+        "desc": "Modern zarafet Türk geleneğiyle buluşuyor"
+      },
+      "service": {
+        "title": "Birinci Sınıf Hizmet",
+        "desc": "Ekibimiz mükemmel deneyiminiz için çalışıyor"
+      }
+    }
+  },
+  "menu_preview": {
+    "title": "Spesyallerimiz",
+    "subtitle": "En sevilen yemeklerimizden bir seçki",
+    "view_full": "Tüm Menüyü Görüntüle"
+  },
+  "testimonials": {
+    "title": "Müşterilerimizin Yorumları",
+    "items": [
+      {
+        "text": "Mannheim'daki en iyi Türk restoranı! Otantik tatlar ve mükemmel hizmet.",
+        "author": "Mehmet Yılmaz",
+        "rating": 5
+      },
+      {
+        "text": "Adana kebapları inanılmaz! Her ziyaret bir lezzet şöleni.",
+        "author": "Ayşe Demir",
+        "rating": 5
+      },
+      {
+        "text": "Harika atmosfer ve nefis yemekler. Kesinlikle tavsiye ederim!",
+        "author": "Ali Kaya",
+        "rating": 5
+      }
+    ]
+  },
+  "gallery_preview": {
+    "title": "Restoranımızdan Görüntüler",
+    "view_all": "Tüm Resimleri Gör"
+  },
+  "contact": {
+    "title": "İletişim & Çalışma Saatleri",
+    "address_label": "Adres",
+    "address": "G2 3-4, 68159 Mannheim, Almanya",
+    "phone_label": "Telefon",
+    "phone": "+49 (621) - 401 646 46",
+    "email_label": "E-posta",
+    "email": "info@adana-restaurant.de",
+    "hours_label": "Çalışma Saatleri",
+    "hours": {
+      "monday": "Pazartesi - Perşembe",
+      "monday_time": "11:00 - 00:00",
+      "friday": "Cuma - Cumartesi",
+      "friday_time": "11:00 - 02:00",
+      "sunday": "Pazar",
+      "sunday_time": "11:00 - 00:00"
+    },
+    "form": {
+      "name": "Adınız",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "message": "Mesajınız",
+      "send": "Mesaj Gönder",
+      "subject": "Konu"
+    }
+  },
+  "footer": {
+    "rights": "Tüm hakları saklıdır",
+    "privacy": "Gizlilik Politikası",
+    "imprint": "Künye",
+    "followus": "Bizi Takip Edin"
+  },
+  "menu_categories": {
+    "soups": "Çorbalar",
+    "salads": "Salatalar",
+    "cold_appetizers": "Soğuk Mezeler",
+    "warm_appetizers": "Sıcak Mezeler",
+    "doner": "Döner",
+    "adana_kebabs": "Adana Kebapları",
+    "grills": "Izgaralar",
+    "pides": "Pide & Lahmacun",
+    "desserts": "Tatlılar",
+    "beverages": "İçecekler"
+  },
+  "download_menu": "Menüyü PDF Olarak İndir"
+}
+

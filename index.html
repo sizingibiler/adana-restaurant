@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adana Ocakbaşı | Premium Turkish Restaurant</title>
+    <meta name="description" content="Premium Turkish dining experience in Mannheim. Authentic Adana kebab, charcoal grills, and traditional mezes.">
+    
+    <!-- Premium Styles -->
+    <link rel="stylesheet" href="assets/css/premium-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Premium Navigation -->
+    <nav class="premium-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Adana Ocakbaşı</a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link" data-lang-key="nav.home">Startseite</a></li>
+                <li><a href="about.html" class="nav-link" data-lang-key="nav.about">Über Uns</a></li>
+                <li><a href="menu.html" class="nav-link" data-lang-key="nav.menu">Speisekarte</a></li>
+                <li><a href="gallery.html" class="nav-link" data-lang-key="nav.gallery">Galerie</a></li>
+                <li><a href="contact.html" class="nav-link" data-lang-key="nav.contact">Kontakt</a></li>
+            </ul>
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="de">DE</button>
+                <button class="lang-btn" data-lang="tr">TR</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+            </div>
+            <div class="mobile-menu-toggle">
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="assets/videos/optimized/hero_video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-lang-key="hero.title">Kulinarischer Genuss auf Höchstem Niveau</h1>
+            <p class="hero-subtitle" data-lang-key="hero.subtitle">Authentische türkische Küche mit Premium-Qualität</p>
+            <a href="#menu-preview" class="cta-button" data-lang-key="hero.button">Menü Entdecken</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features-section">
+        <div class="container">
+            <h2 class="section-title" data-lang-key="features.title">Warum Adana Ocakbaşı?</h2>
+            <p class="section-subtitle" data-lang-key="features.subtitle">Erleben Sie die beste türkische Küche in Mannheim</p>
+            <div class="features-grid">
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3 class="feature-title" data-lang-key="features.charcoal_grill">Authentischer Holzkohlegrill</h3>
+                    <p class="feature-description" data-lang-key="features.charcoal_desc">Traditionell über glühender Holzkohle gegrillt für den perfekten Geschmack</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="feature-title" data-lang-key="features.fresh_ingredients">Frische Zutaten</h3>
+                    <p class="feature-description" data-lang-key="features.fresh_desc">Täglich frische, hochwertige Zutaten direkt vom Markt</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="feature-title" data-lang-key="features.premium_quality">Premium Qualität</h3>
+                    <p class="feature-description" data-lang-key="features.quality_desc">Ausgezeichnete Küche mit jahrelanger Erfahrung</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="feature-title" data-lang-key="features.warm_service">Herzlicher Service</h3>
+                    <p class="feature-description" data-lang-key="features.service_desc">Gastfreundschaft, die von Herzen kommt</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Preview Section -->
+    <section class="section specials-section" id="menu-preview">
+        <div class="container">
+            <h2 class="section-title" data-lang-key="specials.title">Unsere Spezialitäten</h2>
+            <p class="section-subtitle" data-lang-key="specials.subtitle">Eine Auswahl unserer beliebtesten Gerichte</p>
+            
+            <!-- JavaScript will populate this container -->
+            <div id="specials-container" class="card-grid"></div>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="menu.html" class="cta-button" data-lang-key="specials.full_menu">Vollständige Speisekarte</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="animate-on-scroll about-image-block">
+                    <img src="assets/images/optimized/10_1280w.jpg" alt="Restaurant Interior" class="about-image">
+                </div>
+                <div class="animate-on-scroll about-content">
+                    <h2 class="section-title" data-lang-key="about_preview.title">Über Uns</h2>
+                    <h3 style="font-size: 1.3rem; color: var(--color-spiced-gold); margin: 1rem 0;" data-lang-key="about_preview.subtitle">Wir wissen, dass Geschmack und Glück kein Zufall sind</h3>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: var(--light-grey); margin: 2rem 0;" data-lang-key="about_preview.text1">
+                        Unsere Speisen werden deshalb mit höchster Sorgfalt zubereitet und einzigartig präsentiert. Ganz egal, ob für ein Mittag- oder Abendessen, für einen besonderen Tag oder Ihre nächste Dinnerparty, bei uns wird jedes Essen zu einem Erlebnis.
+                    </p>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: var(--light-grey); margin: 2rem 0;" data-lang-key="about_preview.text2">
+                        Lassen Sie sich von uns in einer exklusiven und gemütlichen Ambiente verwöhnen und freuen Sie sich auf die kulinarischen Spezialitäten aus Adana.
+                    </p>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: var(--color-spiced-gold); margin: 2rem 0; font-style: italic;" data-lang-key="about_preview.text3">
+                        Wir freuen uns auf Sie - Ihr Adana-Team
+                    </p>
+                    <a href="about.html" class="cta-button" data-lang-key="about_preview.learn_more">Mehr Erfahren</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Preview -->
+    <section class="section gallery-preview">
+        <div class="container">
+            <h2 class="section-title" data-lang-key="gallery_preview.title">Impressionen</h2>
+            <p class="section-subtitle" data-lang-key="gallery_preview.subtitle">Einblicke in unser Restaurant</p>
+            <div class="masonry-gallery">
+                <div class="gallery-item animate-on-scroll">
+                    <img src="assets/images/optimized/4_768w.jpg" alt="Gallery 1" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="view-icon">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="assets/images/optimized/5_768w.jpg" alt="Gallery 2" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="view-icon">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="assets/images/optimized/6_768w.jpg" alt="Gallery 3" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="view-icon">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="assets/images/optimized/7_768w.jpg" alt="Gallery 4" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="view-icon">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="assets/images/optimized/8_768w.jpg" alt="Gallery 5" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="view-icon">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="assets/images/optimized/9_768w.jpg" alt="Gallery 6" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="view-icon">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="assets/images/optimized/11_768w.jpg" alt="Gallery 7" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="view-icon">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="assets/images/optimized/12_768w.jpg" alt="Gallery 8" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="view-icon">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="gallery.html" class="cta-button" data-lang-key="gallery_preview.view_all">Alle Bilder Ansehen</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Kontakt & Öffnungszeiten</h2>
+            <p class="section-subtitle">Besuchen Sie uns oder reservieren Sie einen Tisch</p>
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll">
+                    <div class="contact-item">
+                        <div class="contact-label">Adresse</div>
+                        <div class="contact-value">G2 3-4, 68159 Mannheim, Germany</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-label">Telefon</div>
+                        <div class="contact-value">
+                            <a href="tel:+4962140164646">+49 (621) 401 646 46</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-label">E-Mail</div>
+                        <div class="contact-value">
+                            <a href="mailto:info@adana-restaurant.de">info@adana-restaurant.de</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-label">Öffnungszeiten</div>
+                        <div class="contact-value">
+                            Montag - Donnerstag: 11:00 - 00:00<br>
+                            Freitag - Samstag: 11:00 - 02:00<br>
+                            Sonntag: 11:00 - 00:00
+                        </div>
+                    </div>
+                </div>
+                <div class="map-container animate-on-scroll">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2592.4123456789!2d8.460000!3d49.487000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDnCsDI5JzEzLjIiTiA4wrAyNyczNi4wIkU!5e0!3m2!1sen!2sde!4v1234567890" 
+                            style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="premium-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Adana Ocakbaşı</h3>
+                <p>Premium türkische Küche. Tradition trifft auf moderne Kulinarik.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Schnelllinks</h3>
+                <ul>
+                    <li><a href="menu.html">Speisekarte</a></li>
+                    <li><a href="gallery.html">Galerie</a></li>
+                    <li><a href="about.html">Über Uns</a></li>
+                    <li><a href="contact.html">Kontakt</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Öffnungszeiten</h3>
+                <ul>
+                    <li>Mo-Do: 11:00 - 00:00</li>
+                    <li>Fr-Sa: 11:00 - 02:00</li>
+                    <li>So: 11:00 - 00:00</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Kontakt</h3>
+                <ul>
+                    <li>📍 G2 3-4, 68159 Mannheim</li>
+                    <li>📞 +49 (621) 401 646 46</li>
+                    <li>✉️ info@adana-restaurant.de</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Adana Ocakbaşı. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <div class="scroll-to-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close">&times;</span>
+            <img src="" alt="Lightbox Image" id="lightboxImage">
+        </div>
+    </div>
+
+    <!-- Enhanced JavaScript -->
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Loader
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('loader').classList.add('hidden');
+            }, 500);
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animated');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Scroll to top
+        const scrollTopBtn = document.getElementById('scrollTop');
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+
+        // Gallery lightbox
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImage = document.getElementById('lightboxImage');
+        const lightboxClose = document.querySelector('.lightbox-close');
+
+        galleryItems.forEach(item => {
+            item.addEventListener('click', () => {
+                const img = item.querySelector('img');
+                lightboxImage.src = img.src.replace('768w', '1920w');
+                lightbox.classList.add('active');
+            });
+        });
+
+        lightboxClose?.addEventListener('click', () => {
+            lightbox.classList.remove('active');
+        });
+
+        lightbox?.addEventListener('click', (e) => {
+            if (e.target === lightbox) {
+                lightbox.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>

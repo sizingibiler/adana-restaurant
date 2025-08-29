@@ -1,0 +1,49 @@
+{
+  "specials": [
+    {
+      "id": "090",
+      "image_base_name": "1",
+      "name": {
+        "de": "Adana Kebap",
+        "tr": "Adana Kebap",
+        "en": "Adana Kebab"
+      },
+      "description": {
+        "de": "Handgemachtes Hackfleischspieß mit orientalischen Gewürzen, scharf gewürzt.",
+        "tr": "Doğu baharatlarıyla elle hazırlanmış, acılı kuzu kıyma şiş.",
+        "en": "Handmade minced lamb skewer with oriental spices, sharply seasoned."
+      },
+      "price": "18.50"
+    },
+    {
+      "id": "071",
+      "image_base_name": "2",
+      "name": {
+        "de": "İçli Köfte",
+        "tr": "İçli Köfte",
+        "en": "Stuffed Meatballs"
+      },
+      "description": {
+        "de": "Gefüllte Bulgurtaschen mit Rinderhackfleisch, Zwiebeln und Gewürzen.",
+        "tr": "Dana kıyması, soğan ve baharatlarla doldurulmuş bulgur kaplamalı köfte.",
+        "en": "Bulgur pockets filled with minced beef, onions, and spices."
+      },
+      "price": "9.00"
+    },
+    {
+      "id": "073",
+      "image_base_name": "3",
+      "name": {
+        "de": "Fırında Peynir",
+        "tr": "Fırında Peynir",
+        "en": "Baked Cheese"
+      },
+      "description": {
+        "de": "Gebackener Schafskäse mit Tomaten, Peperoni und frischen Kräutern.",
+        "tr": "Domates, biber ve taze otlarla fırınlanmış lezzetli koyun peyniri.",
+        "en": "Delicious baked sheep's cheese with tomatoes, peppers, and fresh herbs."
+      },
+      "price": "12.50"
+    }
+  ]
+}

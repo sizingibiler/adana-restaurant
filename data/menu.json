@@ -1,0 +1,83 @@
+{
+  "categories": [
+    {
+      "key": "suppen",
+      "title": { "de": "Suppen", "tr": "Çorbalar", "en": "Soups" },
+      "items": [
+        { "id": "020", "name": "Mercimek Çorbası", "desc": { "de": "Linsensuppe", "tr": "Geleneksel kırmızı mercimek çorbası", "en": "Traditional red lentil soup" }, "price": "7,00", "tags": ["vegetarisch"] },
+        { "id": "021", "name": "Işkembe Çorbası", "desc": { "de": "Kuttelsuppe", "tr": "Terbiyeli işkembe çorbası", "en": "Seasoned tripe soup" }, "price": "8,00", "tags": [] },
+        { "id": "022", "name": "Kelle Paça Çorbası", "desc": { "de": "Lammkopfsuppe", "tr": "Sarımsaklı, sirkeli kelle paça", "en": "Lamb head and trotter soup" }, "price": "8,00", "tags": [] },
+        { "id": "023", "name": "Beykoz Çorbası", "desc": { "de": "Kuttel- & Lammkopfsuppe", "tr": "İşkembe ve kelle paça karışımı", "en": "Mixed tripe and lamb head soup" }, "price": "8,50", "tags": [] }
+      ]
+    },
+    {
+      "key": "salate",
+      "title": { "de": "Salate", "tr": "Salatalar", "en": "Salads" },
+      "items": [
+        { "id": "030", "name": "Beilagen Salat", "desc": { "de": "Mix aus Blattsalat, Tomaten, Paprika, Gurken, Karotten", "tr": "Karışık yeşillik salatası, domates, biber, salatalık, havuç", "en": "Mixed leaf salad, tomatoes, peppers, cucumbers, carrots" }, "price": "6,00", "tags": ["vegan"] },
+        { "id": "031", "name": "Adana Kebap Salatası", "desc": { "de": "Zwiebeln, Tomaten, Petersilie", "tr": "Soğan, domates, maydanoz", "en": "Onions, tomatoes, parsley" }, "price": "9,00", "tags": ["vegan"] },
+        { "id": "032", "name": "Mevsim Salatası", "desc": { "de": "Mix aus Blattsalat, Tomaten, Paprika, Gurken, Karotten", "tr": "Mevsim yeşillikleri, domates, salatalık", "en": "Seasonal greens, tomatoes, cucumbers" }, "price": "9,50", "tags": ["vegan"] },
+        { "id": "033", "name": "Çoban Salatası", "desc": { "de": "Tomaten, Gurken, rote Zwiebeln, Petersilie, Olivenöl", "tr": "Domates, salatalık, kırmızı soğan, maydanoz, zeytinyağı", "en": "Tomatoes, cucumbers, red onions, parsley, olive oil" }, "price": "10,50", "tags": ["vegan"] },
+        { "id": "034", "name": "Gavurdağı / Kaşık Salatası", "desc": { "de": "Tomaten, Gurken, Paprika, Walnüsse, rote Zwiebeln, Käse, Granatapfelsirup, Olivenöl", "tr": "Domates, salatalık, biber, ceviz, kırmızı soğan, peynir, nar ekşisi, zeytinyağı", "en": "Tomatoes, cucumbers, peppers, walnuts, red onions, cheese, pomegranate molasses, olive oil" }, "price": "12,50", "tags": ["vegan"] }
+      ]
+    },
+    {
+      "key": "kalteVorspeisen",
+      "title": { "de": "Kalte Vorspeisen", "tr": "Soğuk Mezeler", "en": "Cold Appetizers" },
+      "items": [
+        { "id": "050", "name": "Kavun", "desc": { "de": "Honigmelone", "tr": "Taze dilim kavun", "en": "Fresh honeydew melon" }, "price": "8,50", "tags": ["vegan"] },
+        { "id": "051", "name": "Beyaz Peynir", "desc": { "de": "100% Schafskäse", "tr": "%100 koyun peyniri", "en": "100% sheep's cheese" }, "price": "9,50", "tags": ["vegetarisch"] },
+        { "id": "052", "name": "Beyaz Peynir ve Kavun Tabağı", "desc": { "de": "Honigmelonen und 100% Schafskäse Teller", "tr": "Kavun ve beyaz peynir tabağı", "en": "Honeydew melon and sheep's cheese platter" }, "price": "15,50", "tags": ["vegetarisch"] },
+        { "id": "056", "name": "Humus", "desc": { "de": "Kichererbsen, Tahin (Sesampaste), Kreuzkümmel, Zitronensaft, Olivenöl, Knoblauch", "tr": "Nohut, tahin, kimyon, limon suyu, zeytinyağı, sarımsak", "en": "Chickpeas, tahini (sesame paste), cumin, lemon juice, olive oil, garlic" }, "price": "8,50", "tags": ["vegan"] },
+        { "id": "062", "name": "Babagannus", "desc": { "de": "Püree aus gegrillter Aubergine, Tomaten, Paprika, Petersilie, Knoblauch, Zwiebeln", "tr": "Közlenmiş patlıcan, domates, biber, maydanoz, sarımsak, soğan püresi", "en": "Puree of grilled eggplant, tomatoes, peppers, parsley, garlic, onions" }, "price": "10,50", "tags": ["vegan"] }
+      ]
+    },
+    {
+      "key": "warmeVorspeisen",
+      "title": { "de": "Warme Vorspeisen", "tr": "Sıcak Mezeler", "en": "Warm Appetizers" },
+      "items": [
+        { "id": "160", "name": "Fındık Lahmacun (2 Stück)", "desc": { "de": "Mini Türkische Pizza mit gewürztem Hackfleisch", "tr": "Baharatlı kıymalı mini Türk pizzası", "en": "Mini Turkish pizza with seasoned minced meat" }, "price": "7,00", "tags": [] },
+        { "id": "071", "name": "Içli Köfte (2 Stück)", "desc": { "de": "Gefüllte Bulgurtaschen mit Rinderhackfleisch, Zwiebeln, Kreuzkümmel", "tr": "Dana kıyması, soğan ve kimyon ile doldurulmuş bulgur köftesi", "en": "Bulgur pockets filled with minced beef, onions, cumin" }, "price": "9,00", "tags": [] }
+      ]
+    },
+    {
+      "key": "doner",
+      "title": { "de": "Döner", "tr": "Döner", "en": "Doner" },
+      "items": [
+        { "id": "080", "name": "Tabakta Döner", "desc": { "de": "Hausgemachtes Dönerfleisch mit Reis oder Steak House Pommes, dazu Salat", "tr": "Ev yapımı döner, pilav veya patates kızartması ve salata ile", "en": "Homemade doner meat with rice or steak house fries, served with salad" }, "price": "14,50", "tags": [] },
+        { "id": "081", "name": "Iskender Kebap", "desc": { "de": "Dönerfleisch auf gerösteten Fladenbrotstücken, würziger Tomatensoße, Joghurt", "tr": "Kızarmış pide üzerinde döner, domates sosu ve yoğurt ile", "en": "Doner meat on roasted flatbread pieces, with spicy tomato sauce and yogurt" }, "price": "17,50", "tags": [] }
+      ]
+    },
+    {
+      "key": "adanaKebaps",
+      "title": { "de": "Adana Kebaps", "tr": "Adana Kebapları", "en": "Adana Kebabs" },
+      "items": [
+        { "id": "090", "name": "Adana Kebap", "desc": { "de": "Gegrillter Lammhackfleischspieß (scharf) dazu gegrillte Tomaten & Paprika, Reis und Pommes", "tr": "Izgara kuzu kıyma şiş (acılı), közlenmiş domates, biber, pilav ve patates ile", "en": "Grilled lamb mince skewer (spicy) with grilled tomatoes & peppers, rice and fries" }, "price": "18,50", "tags": ["scharf"] },
+        { "id": "091", "name": "Urfa Kebap", "desc": { "de": "Gegrillter Lammhackfleischspieß (mild) dazu gegrillte Tomaten & Paprika, Reis und Pommes", "tr": "Izgara kuzu kıyma şiş (acısız), közlenmiş domates, biber, pilav ve patates ile", "en": "Grilled lamb mince skewer (mild) with grilled tomatoes & peppers, rice and fries" }, "price": "18,50", "tags": [] },
+        { "id": "096", "name": "Beyti Kebap", "desc": { "de": "Gegrillter Lammhackfleischspieß, in Yufka gewickelt, Knoblauch-Joghurt-Soße", "tr": "Yufkaya sarılı ızgara kuzu kıyma şiş, sarımsaklı yoğurt sosu ile", "en": "Grilled lamb mince skewer wrapped in yufka, with garlic-yogurt sauce" }, "price": "22,50", "tags": [] }
+      ]
+    },
+    {
+      "key": "grill",
+      "title": { "de": "Grill", "tr": "Izgara", "en": "Grill" },
+      "items": [
+        { "id": "110", "name": "Izgara Köfte", "desc": { "de": "Gegrillte Frikadellen aus Lammhackfleisch mit gegrillten Tomaten und Paprika", "tr": "Kuzu kıymasından ızgara köfte, közlenmiş domates ve biber ile", "en": "Grilled meatballs from minced lamb with grilled tomatoes and peppers" }, "price": "17,50", "tags": [] },
+        { "id": "114", "name": "Tavuk Şiş", "desc": { "de": "Gegrillter Hähnchenspieß mit gegrillten Tomaten und Paprika", "tr": "Izgara tavuk şiş, közlenmiş domates ve biber ile", "en": "Grilled chicken skewer with grilled tomatoes and peppers" }, "price": "19,50", "tags": [] },
+        { "id": "117", "name": "Kuzu Şiş", "desc": { "de": "Gegrillter Lammspieß mit gegrillten Tomaten und Paprika", "tr": "Izgara kuzu şiş, közlenmiş domates ve biber ile", "en": "Grilled lamb skewer with grilled tomatoes and peppers" }, "price": "24,50", "tags": [] },
+        { "id": "120", "name": "Kuzu Pirzola", "desc": { "de": "4 Gegrillte Lammkoteletts mit gegrillten Tomaten und Paprika", "tr": "4 adet ızgara kuzu pirzola, közlenmiş domates ve biber ile", "en": "4 grilled lamb chops with grilled tomatoes and peppers" }, "price": "26,50", "tags": [] },
+        { "id": "121", "name": "Karışık Izgara", "desc": { "de": "Adana Kebap, gegrillter Lammspieß und gegrillter Hähnchenspieß", "tr": "Adana Kebap, kuzu şiş ve tavuk şiş", "en": "Adana Kebab, lamb skewer and chicken skewer" }, "price": "27,50", "tags": [] }
+      ]
+    },
+    {
+      "key": "pide",
+      "title": { "de": "Pide", "tr": "Pide", "en": "Pide" },
+      "items": [
+        { "id": "161", "name": "Lahmacun", "desc": { "de": "Türkische Pizza mit gewürztem Hackfleisch", "tr": "Baharatlı kıymalı Türk pizzası", "en": "Turkish pizza with seasoned minced meat" }, "price": "8,50", "tags": [] },
+        { "id": "162", "name": "Peynirli Pide", "desc": { "de": "Pide mit Weißkäse, Gouda, Kaşar", "tr": "Beyaz peynir, gouda ve kaşar peynirli pide", "en": "Pide with feta, gouda, and kashar cheese" }, "price": "10,50", "tags": ["vegetarisch"] },
+        { "id": "165", "name": "Sucuklu Pide", "desc": { "de": "Pide mit Knoblauchwurst (Sucuk), Kaşar", "tr": "Sucuk ve kaşar peynirli pide", "en": "Pide with garlic sausage (sucuk) and kashar cheese" }, "price": "12,50", "tags": [] },
+        { "id": "166", "name": "Kıymalı Pide", "desc": { "de": "Pide mit Lammhackfleisch, Tomaten, Paprika", "tr": "Kuzu kıyması, domates ve biberli pide", "en": "Pide with minced lamb, tomatoes, peppers" }, "price": "12,50", "tags": [] }
+      ]
+    }
+  ]
+}
+

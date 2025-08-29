@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Über Uns - Adana Ocakbaşı | Premium Turkish Restaurant</title>
+    <meta name="description" content="Erfahren Sie mehr über Adana Ocakbaşı - Tradition, Leidenschaft und authentische türkische Küche seit 2010">
+    
+    <!-- Premium Styles -->
+    <link rel="stylesheet" href="assets/css/premium-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+    
+    <style>
+        /* About Page Specific Styles */
+        .about-hero {
+            position: relative;
+            min-height: 60vh;
+            background: linear-gradient(135deg, var(--color-charcoal) 0%, var(--color-dark-grey) 50%, var(--color-medium-grey) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        
+        .about-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('assets/images/optimized/10_1920w.jpg') center/cover;
+            opacity: 0.3;
+            z-index: 0;
+        }
+        
+        .about-hero-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            max-width: 900px;
+            padding: 0 2rem;
+        }
+        
+        .about-story {
+            padding: 100px 0;
+            background: var(--color-charcoal);
+        }
+        
+        .story-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+            margin-top: 4rem;
+        }
+        
+        .story-content h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--color-spiced-gold);
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        
+        .story-content h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 80px;
+            height: 3px;
+            background: var(--fire-gradient);
+        }
+        
+        .story-content p {
+            font-size: 1.1rem;
+            line-height: 1.9;
+            color: var(--color-soft-white);
+            margin-bottom: 1.5rem;
+        }
+        
+        .story-image {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+        }
+        
+        .story-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+        
+        .story-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        .story-image::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border: 2px solid var(--color-spiced-gold);
+            border-radius: 20px;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        
+        .story-image:hover::after {
+            opacity: 1;
+        }
+        
+        .values-section {
+            padding: 100px 0;
+            background: #FAF2E5;  /* Krem zemin */
+        }
+        
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+        
+        .value-card {
+            text-align: center;
+            padding: 3rem 2rem;
+            background: #FFFFFF;  /* Beyaz kart - krem zemin üzerinde */
+            border-radius: 25px;
+            border: 2px solid #D4B5A0;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+        
+        .value-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, var(--color-terracotta) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+        
+        .value-card:hover::before {
+            opacity: 0.1;
+        }
+        
+        .value-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+            border-color: #8B4513;
+        }
+        
+        .value-icon {
+            font-size: 3.5rem;
+            color: #8B4513;  /* Koyu kahve ikon */
+            margin-bottom: 1.5rem;
+            display: inline-block;
+            transition: transform 0.4s ease;
+        }
+        
+        .value-card:hover .value-icon {
+            transform: scale(1.2) rotate(5deg);
+        }
+        
+        .value-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: #2C1810;  /* Koyu kahve başlık */
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        
+        .value-description {
+            color: #3D2817;  /* Koyu kahve metin */
+            line-height: 1.8;
+            font-size: 1.05rem;
+        }
+        
+        .team-section {
+            padding: 100px 0;
+            background: var(--color-charcoal);
+        }
+        
+        .team-intro {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 4rem;
+        }
+        
+        .team-intro p {
+            font-size: 1.2rem;
+            color: var(--color-soft-white);
+            line-height: 1.8;
+        }
+        
+        .cta-section {
+            padding: 100px 0;
+            background: linear-gradient(135deg, var(--color-dark-grey) 0%, var(--color-medium-grey) 100%);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at center, rgba(234, 164, 33, 0.1) 0%, transparent 50%);
+            animation: rotate 20s linear infinite;
+        }
+        
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        .cta-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .cta-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--color-spiced-gold);
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .cta-subtitle {
+            font-size: 1.3rem;
+            color: var(--color-soft-white);
+            margin-bottom: 3rem;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .btn-fire {
+            padding: 1.2rem 3rem;
+            background: var(--fire-gradient);
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 50px;
+            transition: all 0.4s ease;
+            display: inline-block;
+        }
+        
+        .btn-fire:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--fire-glow);
+        }
+        
+        .btn-outline {
+            padding: 1.2rem 3rem;
+            background: transparent;
+            color: var(--color-spiced-gold);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 2px solid var(--color-spiced-gold);
+            border-radius: 50px;
+            transition: all 0.4s ease;
+            display: inline-block;
+        }
+        
+        .btn-outline:hover {
+            background: var(--color-spiced-gold);
+            color: var(--color-charcoal);
+            transform: translateY(-3px);
+            box-shadow: var(--gold-glow);
+        }
+        
+        @media (max-width: 968px) {
+            .story-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            
+            .cta-title {
+                font-size: 2rem;
+            }
+            
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Premium Navigation -->
+    <nav class="premium-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Adana Ocakbaşı</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Startseite</a></li>
+                <li><a href="about.html" class="nav-link">Über Uns</a></li>
+                <li><a href="menu.html" class="nav-link">Speisekarte</a></li>
+                <li><a href="gallery.html" class="nav-link">Galerie</a></li>
+                <li><a href="contact.html" class="nav-link">Kontakt</a></li>
+            </ul>
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="de">DE</button>
+                <button class="lang-btn" data-lang="tr">TR</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+            </div>
+            <div class="mobile-menu-toggle">
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Hero Section -->
+    <section class="about-hero">
+        <div class="about-hero-content animate-on-scroll">
+            <h1 class="hero-title">Unsere Geschichte</h1>
+            <p class="hero-subtitle">Wo Tradition auf Leidenschaft trifft</p>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="about-story">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-content animate-on-scroll">
+                    <h2>Seit 2010 in Mannheim</h2>
+                    <p>
+                        Unsere Reise begann mit einem einfachen Traum: die authentischen Aromen der türkischen Küche 
+                        nach Mannheim zu bringen. Was als kleine Familienunternehmung startete, hat sich zu einem 
+                        der beliebtesten türkischen Restaurants der Region entwickelt.
+                    </p>
+                    <p>
+                        Der Name "Ocakbaşı" bedeutet wörtlich "am Herd" und symbolisiert die traditionelle Art 
+                        des Grillens über offener Holzkohle. Bei uns ist jedes Gericht eine Hommage an diese 
+                        jahrhundertealte Tradition, verfeinert mit moderner Kochkunst.
+                    </p>
+                    <p>
+                        Unsere Küche wird geleitet von Meisterköchen, die ihr Handwerk in den besten Restaurants 
+                        Istanbuls und Adanas erlernt haben. Sie bringen nicht nur Rezepte mit, sondern auch die 
+                        Seele der türkischen Gastfreundschaft.
+                    </p>
+                </div>
+                <div class="story-image animate-on-scroll">
+                    <img src="assets/images/optimized/10_1280w.jpg" alt="Adana Ocakbaşı Restaurant Interior" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurant Image Section -->
+    <section class="about-image-section">
+        <div class="container">
+            <div class="about-image-wrapper animate-on-scroll">
+                <img src="assets/images/originals/about_2_a192f6da57.png" alt="Adana Ocakbaşı Restaurant" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="container">
+            <h2 class="section-title">Unsere Werte</h2>
+            <p class="section-subtitle">Was uns antreibt und definiert</p>
+            
+            <div class="values-grid">
+                <div class="value-card animate-on-scroll">
+                    <div class="value-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3 class="value-title">Authentizität</h3>
+                    <p class="value-description">
+                        Jedes Gericht wird nach traditionellen Rezepten zubereitet, die von Generation 
+                        zu Generation weitergegeben wurden.
+                    </p>
+                </div>
+                
+                <div class="value-card animate-on-scroll">
+                    <div class="value-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="value-title">Leidenschaft</h3>
+                    <p class="value-description">
+                        Kochen ist für uns mehr als ein Beruf - es ist eine Leidenschaft, die in jedem 
+                        Gericht spürbar ist.
+                    </p>
+                </div>
+                
+                <div class="value-card animate-on-scroll">
+                    <div class="value-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="value-title">Qualität</h3>
+                    <p class="value-description">
+                        Nur die frischesten Zutaten und hochwertigsten Gewürze finden den Weg in unsere Küche.
+                    </p>
+                </div>
+                
+                <div class="value-card animate-on-scroll">
+                    <div class="value-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="value-title">Gastfreundschaft</h3>
+                    <p class="value-description">
+                        Bei uns ist jeder Gast ein Teil der Familie. Türkische Gastfreundschaft ist unser Versprechen.
+                    </p>
+                </div>
+                
+                <div class="value-card animate-on-scroll">
+                    <div class="value-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="value-title">Exzellenz</h3>
+                    <p class="value-description">
+                        Wir streben nach Perfektion in allem was wir tun - vom Service bis zum letzten Bissen.
+                    </p>
+                </div>
+                
+                <div class="value-card animate-on-scroll">
+                    <div class="value-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 class="value-title">Tradition</h3>
+                    <p class="value-description">
+                        Wir bewahren die kulinarischen Traditionen der Türkei und teilen sie mit der Welt.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+        <div class="container">
+            <h2 class="section-title">Unser Team</h2>
+            <div class="team-intro animate-on-scroll">
+                <p>
+                    Hinter jedem großartigen Restaurant steht ein außergewöhnliches Team. 
+                    Unsere Mitarbeiter sind das Herzstück von Adana Ocakbaşı - von unseren 
+                    talentierten Köchen bis zu unserem aufmerksamen Servicepersonal.
+                </p>
+            </div>
+            
+            <div class="story-grid">
+                <div class="story-image animate-on-scroll">
+                    <img src="assets/images/optimized/11_1280w.jpg" alt="Unser Küchenteam" loading="lazy">
+                </div>
+                <div class="story-content animate-on-scroll">
+                    <h2>Meisterhafte Kochkunst</h2>
+                    <p>
+                        Unser Küchenchef bringt über 20 Jahre Erfahrung aus den renommiertesten 
+                        Restaurants Istanbuls mit. Sein Team besteht aus spezialisierten Köchen 
+                        für Grillgerichte, Meze und traditionelle Desserts.
+                    </p>
+                    <p>
+                        Gemeinsam kreieren sie täglich Gerichte, die nicht nur den Gaumen erfreuen, 
+                        sondern auch Geschichten erzählen - Geschichten von Tradition, Handwerk 
+                        und Liebe zum Detail.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content animate-on-scroll">
+                <h2 class="cta-title">Erleben Sie Adana Ocakbaşı</h2>
+                <p class="cta-subtitle">Reservieren Sie noch heute Ihren Tisch und tauchen Sie ein in die Welt der türkischen Küche</p>
+                <div class="cta-buttons">
+                    <a href="menu.html" class="btn-fire">Speisekarte Ansehen</a>
+                    <a href="contact.html" class="btn-outline">Tisch Reservieren</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="premium-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Adana Ocakbaşı</h3>
+                <p>Premium türkische Küche. Tradition trifft auf moderne Kulinarik.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Schnelllinks</h3>
+                <ul>
+                    <li><a href="menu.html">Speisekarte</a></li>
+                    <li><a href="gallery.html">Galerie</a></li>
+                    <li><a href="about.html">Über Uns</a></li>
+                    <li><a href="contact.html">Kontakt</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Öffnungszeiten</h3>
+                <ul>
+                    <li>Mo-Do: 11:00 - 00:00</li>
+                    <li>Fr-Sa: 11:00 - 02:00</li>
+                    <li>So: 11:00 - 00:00</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Kontakt</h3>
+                <ul>
+                    <li>📍 G2 3-4, 68159 Mannheim</li>
+                    <li>📞 +49 (621) 401 646 46</li>
+                    <li>✉️ info@adana-restaurant.de</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Adana Ocakbaşı. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <div class="scroll-to-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Loader
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('loader').classList.add('hidden');
+            }, 500);
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animated');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Scroll to top
+        const scrollTopBtn = document.getElementById('scrollTop');
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+
+        scrollTopBtn?.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+    </script>
+</body>
+</html>

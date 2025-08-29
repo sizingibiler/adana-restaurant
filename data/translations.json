@@ -1,0 +1,385 @@
+{
+  "de": {
+    "nav": {
+      "home": "Startseite",
+      "about": "Über Uns",
+      "menu": "Speisekarte",
+      "gallery": "Galerie",
+      "contact": "Kontakt"
+    },
+    "hero": {
+      "title": "Kulinarischer Genuss auf Höchstem Niveau",
+      "subtitle": "Authentische türkische Küche mit Premium-Qualität",
+      "cta": "Menü Entdecken"
+    },
+    "about": {
+      "title": "Über Uns",
+      "subtitle": "Wir wissen, dass Geschmack und Glück kein Zufall sind",
+      "main_text": "Unsere Speisen werden deshalb mit höchster Sorgfalt zubereitet und einzigartig präsentiert. Ganz egal, ob für ein Mittag- oder Abendessen, für einen besonderen Tag oder Ihre nächste Dinnerparty, bei uns wird jedes Essen zu einem Erlebnis. Lassen Sie sich von uns in einer exklusiven und gemütlichen Ambiente verwöhnen und freuen Sie sich auf die kulinarischen Spezialitäten aus Adana.",
+      "closing": "Wir freuen uns auf Sie - Ihr Adana-Team",
+      "since": "Authentische Türkische Küche",
+      "values": "Unsere Werte",
+      "values_subtitle": "Was uns antreibt und definiert",
+      "team": "Adana Kebab Tradition",
+      "team_intro": "Authentische Adana Kebab Zubereitung erfordert Erfahrung und Leidenschaft. Unser Küchenteam beherrscht die traditionellen Techniken der türkischen Grillküche perfekt.",
+      "authenticity": "Authentizität",
+      "authenticity_desc": "Jedes Gericht wird nach traditionellen Rezepten zubereitet, die von Generation zu Generation weitergegeben wurden.",
+      "passion": "Leidenschaft",
+      "passion_desc": "Kochen ist für uns mehr als ein Beruf - es ist eine Leidenschaft, die in jedem Gericht spürbar ist.",
+      "quality": "Qualität",
+      "quality_desc": "Nur die frischesten Zutaten und hochwertigsten Gewürze finden den Weg in unsere Küche.",
+      "hospitality": "Gastfreundschaft",
+      "hospitality_desc": "Bei uns ist jeder Gast ein Teil der Familie. Türkische Gastfreundschaft ist unser Versprechen.",
+      "excellence": "Exzellenz",
+      "excellence_desc": "Wir streben nach Perfektion in allem was wir tun - vom Service bis zum letzten Bissen.",
+      "tradition": "Tradition",
+      "tradition_desc": "Wir bewahren die kulinarischen Traditionen der Türkei und teilen sie mit der Welt.",
+      "masterful": "Adana Kebab Spezialitäten",
+      "masterful_p1": "Unser Fokus liegt auf authentischen Adana Kebab und türkischen Grillspezialitäten. Jeder Kebab wird frisch zubereitet und über glühender Holzkohle gegrillt.",
+      "masterful_p2": "Von Adana Kebab über Urfa Kebab bis zu gemischten Grilltellern - bei uns finden Sie die besten türkischen Fleischgerichte in Mannheim. Frische Zutaten und traditionelle Zubereitungsarten stehen im Mittelpunkt.",
+      "experience": "Erleben Sie Adana Ocakbaşı",
+      "reserve_today": "Reservieren Sie noch heute Ihren Tisch und tauchen Sie ein in die Welt der türkischen Küche",
+      "view_menu": "Speisekarte Ansehen",
+      "make_reservation": "Tisch Reservieren"
+    },
+    "menu": {
+      "title": "Speisekarte",
+      "subtitle": "Entdecken Sie unsere vielfältigen türkischen Spezialitäten",
+      "download": "PDF Herunterladen",
+      "complete": "Vollständige Speisekarte",
+      "download_subtitle": "Laden Sie unsere komplette Speisekarte als PDF herunter"
+    },
+    "gallery": {
+      "title": "Impressionen",
+      "subtitle": "Einblicke in unser Restaurant",
+      "filter_all": "Alle",
+      "filter_food": "Speisen",
+      "filter_restaurant": "Restaurant",
+      "filter_team": "Team"
+    },
+    "contact": {
+      "title": "Kontakt & Öffnungszeiten",
+      "subtitle": "Besuchen Sie uns oder reservieren Sie einen Tisch",
+      "address": "Adresse",
+      "phone": "Telefon",
+      "email": "E-Mail",
+      "hours": "Öffnungszeiten",
+      "reservation": "Reservierung",
+      "monday_thursday": "Montag - Donnerstag",
+      "friday_saturday": "Freitag - Samstag",
+      "sunday": "Sonntag"
+    },
+    "features": {
+      "title": "Warum Adana Ocakbaşı?",
+      "subtitle": "Erleben Sie die beste türkische Küche in Mannheim",
+      "charcoal_grill": "Authentischer Holzkohlegrill",
+      "charcoal_desc": "Traditionell über glühender Holzkohle gegrillt für den perfekten Geschmack",
+      "fresh_ingredients": "Frische Zutaten",
+      "fresh_desc": "Täglich frische, hochwertige Zutaten direkt vom Markt",
+      "premium_quality": "Premium Qualität",
+      "quality_desc": "Ausgezeichnete Küche mit jahrelanger Erfahrung",
+      "warm_service": "Herzlicher Service",
+      "service_desc": "Gastfreundschaft, die von Herzen kommt"
+    },
+    "menu_preview": {
+      "title": "Unsere Spezialitäten",
+      "subtitle": "Eine Auswahl unserer beliebtesten Gerichte",
+      "adana_kebab": "Adana Kebab",
+      "adana_desc": "Handgemachtes Hackfleischspieß mit orientalischen Gewürzen, scharf gewürzt",
+      "urfa_kebab": "Urfa Kebab",
+      "urfa_desc": "Mild gewürztes Hackfleischspieß mit besonderen Kräutern",
+      "mix_grill": "Mix Grill Teller",
+      "mix_desc": "Vielfältige Auswahl unserer besten Grillspezialitäten",
+      "full_menu": "Vollständige Speisekarte"
+    },
+    "about_preview": {
+      "title": "Über Uns",
+      "subtitle": "Wir wissen, dass Geschmack und Glück kein Zufall sind",
+      "text1": "Unsere Speisen werden deshalb mit höchster Sorgfalt zubereitet und einzigartig präsentiert. Ganz egal, ob für ein Mittag- oder Abendessen, für einen besonderen Tag oder Ihre nächste Dinnerparty, bei uns wird jedes Essen zu einem Erlebnis.",
+      "text2": "Lassen Sie sich von uns in einer exklusiven und gemütlichen Ambiente verwöhnen und freuen Sie sich auf die kulinarischen Spezialitäten aus Adana.",
+      "text3": "Wir freuen uns auf Sie - Ihr Adana-Team",
+      "learn_more": "Mehr Erfahren"
+    },
+    "gallery_preview": {
+      "title": "Impressionen",
+      "subtitle": "Einblicke in unser Restaurant",
+      "view_all": "Alle Bilder Ansehen"
+    },
+    "footer": {
+      "rights": "Alle Rechte vorbehalten",
+      "quicklinks": "Schnelllinks",
+      "premium_turkish": "Premium türkische Küche. Tradition trifft auf moderne Kulinarik.",
+      "opening_hours": "Öffnungszeiten"
+    },
+    "common": {
+      "welcome": "Willkommen",
+      "discover": "Entdecken",
+      "learn_more": "Mehr erfahren"
+    }
+  },
+  "tr": {
+    "nav": {
+      "home": "Ana Sayfa",
+      "about": "Hakkımızda",
+      "menu": "Menü",
+      "gallery": "Galeri",
+      "contact": "İletişim"
+    },
+    "hero": {
+      "title": "En Yüksek Seviyede Lezzet Deneyimi",
+      "subtitle": "Premium kalitede otantik Türk mutfağı",
+      "cta": "Menüyü Keşfedin"
+    },
+    "about": {
+      "title": "Hakkımızda",
+      "subtitle": "Lezzet ve mutluluğun tesadüf olmadığını biliyoruz",
+      "main_text": "Bu nedenle yemeklerimiz en yüksek özenle hazırlanır ve eşsiz bir şekilde sunulur. Öğle veya akşam yemeği, özel bir gün ya da bir sonraki yemek davetiniz için olsun, bizde her yemek bir deneyime dönüşür. Kendinizi özel ve samimi bir ortamda şımartmaya bırakın ve Adana'nın lezzetli spesiyalitelerini tatmaya hazırlanın.",
+      "closing": "Sizi bekliyoruz - Adana Ekibiniz",
+      "since": "Otantik Türk Mutfağı",
+      "values": "Değerlerimiz",
+      "values_subtitle": "Bizi motive eden ve tanımlayan şeyler",
+      "team": "Adana Kebab Geleneği",
+      "team_intro": "Otantik Adana Kebab hazırlığı deneyim ve tutku gerektirir. Mutfak ekibimiz Türk ızgara mutfağının geleneksel tekniklerini mükemmel şekilde bilir.",
+      "authenticity": "Otantiklik",
+      "authenticity_desc": "Her yemek nesillerce aktarılan geleneksel tariflere göre hazırlanır.",
+      "passion": "Tutku",
+      "passion_desc": "Yemek pişirmek bizim için bir meslekten fazlası - her yemeğimizde hissedilen bir tutkudur.",
+      "quality": "Kalite",
+      "quality_desc": "Sadece en taze malzemeler ve en kaliteli baharatlar mutfağımıza girer.",
+      "hospitality": "Misafirperverlik",
+      "hospitality_desc": "Bizde her misafir ailenin bir parçasıdır. Türk misafirperverliği bizim sözümüzdür.",
+      "excellence": "Mükemmellik",
+      "excellence_desc": "Yaptığımız her şeyde mükemmelliği hedefliyoruz - hizmetten son lokmaya kadar.",
+      "tradition": "Gelenek",
+      "tradition_desc": "Türkiye'nin mutfak geleneklerini koruyoruz ve dünyayla paylaşıyoruz.",
+      "masterful": "Adana Kebab Uzmanlığı",
+      "masterful_p1": "Odak noktanız otantik Adana Kebab ve Türk ızgara spesiyalleridir. Her kebab taze hazırlanır ve közde ızgara yapılır.",
+      "masterful_p2": "Adana Kebab'ından Urfa Kebab'ına, karışık ızgara tabaklarına kadar - Mannheim'da en iyi Türk et yemeklerini bulursunuz. Taze malzemeler ve geleneksel hazırlama yöntemleri ön plandadır.",
+      "experience": "Adana Ocakbaşı'nı Deneyimleyin",
+      "reserve_today": "Bugün masanızı rezerve edin ve Türk mutfağının dünyasına dalın",
+      "view_menu": "Menüyü Görüntüle",
+      "make_reservation": "Rezervasyon Yap"
+    },
+    "menu": {
+      "title": "Menü",
+      "subtitle": "Çeşitli Türk spesiyallerimizi keşfedin",
+      "download": "PDF İndir",
+      "complete": "Tam Menü",
+      "download_subtitle": "Komple menümüzü PDF olarak indirin"
+    },
+    "gallery": {
+      "title": "Görüntüler",
+      "subtitle": "Restoranımızdan görüntüler",
+      "filter_all": "Tümü",
+      "filter_food": "Yemekler",
+      "filter_restaurant": "Restoran",
+      "filter_team": "Ekip"
+    },
+    "contact": {
+      "title": "İletişim & Çalışma Saatleri",
+      "subtitle": "Bizi ziyaret edin veya masanızı rezerve edin",
+      "address": "Adres",
+      "phone": "Telefon",
+      "email": "E-Posta",
+      "hours": "Çalışma Saatleri",
+      "reservation": "Rezervasyon",
+      "monday_thursday": "Pazartesi - Perşembe",
+      "friday_saturday": "Cuma - Cumartesi",
+      "sunday": "Pazar"
+    },
+    "features": {
+      "title": "Neden Adana Ocakbaşı?",
+      "subtitle": "Mannheim'da en iyi Türk mutfağını deneyimleyin",
+      "charcoal_grill": "Otantik Kömür Mangal",
+      "charcoal_desc": "Geleneksel olarak közde pişirilerek mükemmel lezzet elde edilir",
+      "fresh_ingredients": "Taze Malzemeler",
+      "fresh_desc": "Her gün pazardan getirilen taze, yüksek kaliteli malzemeler",
+      "premium_quality": "Premium Kalite",
+      "quality_desc": "Yıllarca deneyimle mükemmel mutfak",
+      "warm_service": "Sıcak Hizmet",
+      "service_desc": "Gönülden gelen misafirperverlik"
+    },
+    "menu_preview": {
+      "title": "Spesiyallerimiz",
+      "subtitle": "En popüler yemeklerimizden seçkiler",
+      "adana_kebab": "Adana Kebabı",
+      "adana_desc": "El yapımı kıymalı şiş, doğu baharatlarıyla acılı",
+      "urfa_kebab": "Urfa Kebabı",
+      "urfa_desc": "Özel otlarla hafif baharatlı kıymalı şiş",
+      "mix_grill": "Karışık Izgara Tabağı",
+      "mix_desc": "En iyi ızgara spesiyallerimizin çeşitli seçimi",
+      "full_menu": "Tam Menü"
+    },
+    "about_preview": {
+      "title": "Hakkımızda",
+      "subtitle": "Lezzet ve mutluluğun tesadüf olmadığını biliyoruz",
+      "text1": "Bu nedenle yemeklerimiz en yüksek özenle hazırlanır ve eşsiz bir şekilde sunulur. Öğle veya akşam yemeği, özel bir gün ya da bir sonraki yemek davetiniz için olsun, bizde her yemek bir deneyime dönüşür.",
+      "text2": "Kendinizi özel ve samimi bir ortamda şımartmaya bırakın ve Adana'nın lezzetli spesiyalitelerini tatmaya hazırlanın.",
+      "text3": "Sizi bekliyoruz - Adana Ekibiniz",
+      "learn_more": "Daha Fazla Öğren"
+    },
+    "gallery_preview": {
+      "title": "Görüntüler",
+      "subtitle": "Restoranımızdan görüntüler",
+      "view_all": "Tüm Resimleri Görüntüle"
+    },
+    "footer": {
+      "rights": "Tüm hakları saklıdır",
+      "quicklinks": "Hızlı Linkler",
+      "premium_turkish": "Premium Türk mutfağı. Gelenek modern mutfakla buluşuyor.",
+      "opening_hours": "Çalışma Saatleri"
+    },
+    "common": {
+      "welcome": "Hoş Geldiniz",
+      "discover": "Keşfedin",
+      "learn_more": "Daha Fazla"
+    }
+  },
+  "en": {
+    "nav": {
+      "home": "Home",
+      "about": "About Us",
+      "menu": "Menu",
+      "gallery": "Gallery",
+      "contact": "Contact"
+    },
+    "hero": {
+      "title": "Culinary Pleasure at the Highest Level",
+      "subtitle": "Authentic Turkish cuisine with premium quality",
+      "cta": "Discover Menu"
+    },
+    "about": {
+      "title": "About Us",
+      "subtitle": "We know that taste and happiness are no coincidence",
+      "main_text": "That's why our dishes are prepared with the utmost care and presented uniquely. Whether for lunch or dinner, for a special day or your next dinner party, every meal becomes an experience with us. Let us pamper you in an exclusive and cozy ambiance and look forward to the culinary specialties from Adana.",
+      "closing": "We look forward to seeing you - Your Adana Team",
+      "since": "Authentic Turkish Cuisine",
+      "values": "Our Values",
+      "values_subtitle": "What drives and defines us",
+      "team": "Adana Kebab Tradition",
+      "team_intro": "Authentic Adana Kebab preparation requires experience and passion. Our kitchen team perfectly masters the traditional techniques of Turkish grill cuisine.",
+      "authenticity": "Authenticity",
+      "authenticity_desc": "Every dish is prepared according to traditional recipes that have been passed down from generation to generation.",
+      "passion": "Passion",
+      "passion_desc": "Cooking is more than just a profession for us - it's a passion that can be felt in every dish.",
+      "quality": "Quality",
+      "quality_desc": "Only the freshest ingredients and highest quality spices find their way into our kitchen.",
+      "hospitality": "Hospitality",
+      "hospitality_desc": "With us, every guest is part of the family. Turkish hospitality is our promise.",
+      "excellence": "Excellence",
+      "excellence_desc": "We strive for perfection in everything we do - from service to the last bite.",
+      "tradition": "Tradition",
+      "tradition_desc": "We preserve Turkey's culinary traditions and share them with the world.",
+      "masterful": "Adana Kebab Specialties",
+      "masterful_p1": "Our focus is on authentic Adana Kebab and Turkish grill specialties. Every kebab is freshly prepared and grilled over glowing charcoal.",
+      "masterful_p2": "From Adana Kebab to Urfa Kebab to mixed grill platters - you'll find the best Turkish meat dishes in Mannheim. Fresh ingredients and traditional preparation methods are our priority.",
+      "experience": "Experience Adana Ocakbaşı",
+      "reserve_today": "Reserve your table today and immerse yourself in the world of Turkish cuisine",
+      "view_menu": "View Menu",
+      "make_reservation": "Make Reservation"
+    },
+    "menu": {
+      "title": "Menu",
+      "subtitle": "Discover our diverse Turkish specialties",
+      "download": "Download PDF",
+      "complete": "Complete Menu",
+      "download_subtitle": "Download our complete menu as PDF"
+    },
+    "gallery": {
+      "title": "Impressions",
+      "subtitle": "Views from our restaurant",
+      "filter_all": "All",
+      "filter_food": "Food",
+      "filter_restaurant": "Restaurant",
+      "filter_team": "Team"
+    },
+    "contact": {
+      "title": "Contact & Opening Hours",
+      "subtitle": "Visit us or reserve your table",
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Opening Hours",
+      "reservation": "Reservation",
+      "monday_thursday": "Monday - Thursday",
+      "friday_saturday": "Friday - Saturday",
+      "sunday": "Sunday"
+    },
+    "features": {
+      "title": "Why Adana Ocakbaşı?",
+      "subtitle": "Experience the best Turkish cuisine in Mannheim",
+      "charcoal_grill": "Authentic Charcoal Grill",
+      "charcoal_desc": "Traditionally grilled over glowing charcoal for perfect taste",
+      "fresh_ingredients": "Fresh Ingredients",
+      "fresh_desc": "Daily fresh, high-quality ingredients directly from the market",
+      "premium_quality": "Premium Quality",
+      "quality_desc": "Excellent cuisine with years of experience",
+      "warm_service": "Warm Service",
+      "service_desc": "Hospitality that comes from the heart"
+    },
+    "menu_preview": {
+      "title": "Our Specialties",
+      "subtitle": "A selection of our most popular dishes",
+      "adana_kebab": "Adana Kebab",
+      "adana_desc": "Handmade minced meat skewer with oriental spices, spicy",
+      "urfa_kebab": "Urfa Kebab",
+      "urfa_desc": "Mildly spiced minced meat skewer with special herbs",
+      "mix_grill": "Mix Grill Platter",
+      "mix_desc": "Diverse selection of our best grill specialties",
+      "full_menu": "Complete Menu"
+    },
+    "about_preview": {
+      "title": "About Us",
+      "subtitle": "We know that taste and happiness are no coincidence",
+      "text1": "That's why our dishes are prepared with the utmost care and presented uniquely. Whether for lunch or dinner, for a special day or your next dinner party, every meal becomes an experience with us.",
+      "text2": "Let us pamper you in an exclusive and cozy ambiance and look forward to the culinary specialties from Adana.",
+      "text3": "We look forward to seeing you - Your Adana Team",
+      "learn_more": "Learn More"
+    },
+    "gallery_preview": {
+      "title": "Impressions",
+      "subtitle": "Views from our restaurant",
+      "view_all": "View All Images"
+    },
+    "footer": {
+      "rights": "All rights reserved",
+      "quicklinks": "Quick Links",
+      "premium_turkish": "Premium Turkish cuisine. Tradition meets modern culinary art.",
+      "opening_hours": "Opening Hours"
+    },
+    "common": {
+      "welcome": "Welcome",
+      "discover": "Discover",
+      "learn_more": "Learn More"
+    }
+  },
+  "days": {
+    "de": {
+      "monday": "Montag",
+      "tuesday": "Dienstag",
+      "wednesday": "Mittwoch",
+      "thursday": "Donnerstag",
+      "friday": "Freitag",
+      "saturday": "Samstag",
+      "sunday": "Sonntag"
+    },
+    "tr": {
+      "monday": "Pazartesi",
+      "tuesday": "Salı",
+      "wednesday": "Çarşamba",
+      "thursday": "Perşembe",
+      "friday": "Cuma",
+      "saturday": "Cumartesi",
+      "sunday": "Pazar"
+    },
+    "en": {
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday",
+      "saturday": "Saturday",
+      "sunday": "Sunday"
+    }
+  }
+}

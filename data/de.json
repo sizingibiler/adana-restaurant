@@ -1,0 +1,113 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "about": "Über Uns",
+    "menu": "Speisekarte",
+    "gallery": "Galerie",
+    "contact": "Kontakt",
+    "reservation": "Reservieren"
+  },
+  "hero": {
+    "title": "KULINARISCHER GENUSS AUF HÖCHSTEM NIVEAU",
+    "subtitle": "Genießen Sie authentische türkische Spezialitäten im Herzen von Mannheim.",
+    "button": "Jetzt Reservieren"
+  },
+  "about": {
+    "title": "Über Uns",
+    "heading": "Wir wissen, dass Geschmack und Glück kein Zufall sind",
+    "text": "Unsere Speisen werden deshalb mit höchster Sorgfalt zubereitet und einzigartig präsentiert. Ganz egal, ob für ein Mittag- oder Abendessen, für einen besonderen Tag oder Ihre nächste Dinnerparty, bei uns wird jedes Essen zu einem Erlebnis. Lassen Sie sich von uns in einer exklusiven und gemütlichen Ambiente verwöhnen und freuen Sie sich auf die kulinarischen Spezialitäten aus Adana. Wir freuen uns auf Sie, Ihr Adana-Team.",
+    "readmore": "Mehr erfahren"
+  },
+  "features": {
+    "title": "Unsere Besonderheiten",
+    "items": {
+      "quality": {
+        "title": "Premium Qualität",
+        "desc": "100% Halal-zertifiziertes Fleisch und Bio-Produkte"
+      },
+      "atmosphere": {
+        "title": "Einzigartige Atmosphäre",
+        "desc": "Moderne Eleganz trifft türkische Tradition"
+      },
+      "service": {
+        "title": "Erstklassiger Service",
+        "desc": "Unser Team sorgt für Ihr perfektes Erlebnis"
+      }
+    }
+  },
+  "menu_preview": {
+    "title": "Unsere Spezialitäten",
+    "subtitle": "Eine Auswahl unserer beliebtesten Gerichte",
+    "view_full": "Vollständige Speisekarte ansehen"
+  },
+  "testimonials": {
+    "title": "Was unsere Gäste sagen",
+    "items": [
+      {
+        "text": "Das beste türkische Restaurant in Mannheim! Authentische Geschmäcker und erstklassiger Service.",
+        "author": "Michael Schmidt",
+        "rating": 5
+      },
+      {
+        "text": "Die Adana Kebaps sind unglaublich! Jeder Besuch ist ein kulinarisches Erlebnis.",
+        "author": "Sarah Weber",
+        "rating": 5
+      },
+      {
+        "text": "Fantastische Atmosphäre und köstliches Essen. Sehr empfehlenswert!",
+        "author": "Thomas Müller",
+        "rating": 5
+      }
+    ]
+  },
+  "gallery_preview": {
+    "title": "Eindrücke aus unserem Restaurant",
+    "view_all": "Alle Bilder ansehen"
+  },
+  "contact": {
+    "title": "Kontakt & Öffnungszeiten",
+    "address_label": "Adresse",
+    "address": "G2 3-4, 68159 Mannheim, Germany",
+    "phone_label": "Telefon",
+    "phone": "+49 (621) - 401 646 46",
+    "email_label": "E-Mail",
+    "email": "info@adana-restaurant.de",
+    "hours_label": "Öffnungszeiten",
+    "hours": {
+      "monday": "Montag - Donnerstag",
+      "monday_time": "11:00 - 00:00 Uhr",
+      "friday": "Freitag - Samstag",
+      "friday_time": "11:00 - 02:00 Uhr",
+      "sunday": "Sonntag",
+      "sunday_time": "11:00 - 00:00 Uhr"
+    },
+    "form": {
+      "name": "Name",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "message": "Nachricht",
+      "send": "Nachricht senden",
+      "subject": "Betreff"
+    }
+  },
+  "footer": {
+    "rights": "Alle Rechte vorbehalten",
+    "privacy": "Datenschutz",
+    "imprint": "Impressum",
+    "followus": "Folgen Sie uns"
+  },
+  "menu_categories": {
+    "soups": "Suppen",
+    "salads": "Salate",
+    "cold_appetizers": "Kalte Vorspeisen",
+    "warm_appetizers": "Warme Vorspeisen",
+    "doner": "Döner",
+    "adana_kebabs": "Adana Kebaps",
+    "grills": "Vom Grill",
+    "pides": "Pide & Lahmacun",
+    "desserts": "Desserts",
+    "beverages": "Getränke"
+  },
+  "download_menu": "Speisekarte als PDF herunterladen"
+}
+

@@ -1,0 +1,204 @@
+{
+  "pages": [
+    {
+      "image": "Adana_Speisekarte_230504_web_pages-to-jpg-0001.jpg",
+      "title": { 
+        "de": "Suppen, Salate & Kalte Vorspeisen", 
+        "tr": "Çorbalar, Salatalar & Soğuk Mezeler", 
+        "en": "Soups, Salads & Cold Appetizers" 
+      },
+      "tags": ["suppen", "salate", "kalte_vorspeisen"]
+    },
+    {
+      "image": "Adana_Speisekarte_230504_web_pages-to-jpg-0002.jpg",
+      "title": { 
+        "de": "Warme Vorspeisen", 
+        "tr": "Sıcak Mezeler", 
+        "en": "Warm Appetizers" 
+      },
+      "tags": ["warme_vorspeisen"]
+    },
+    {
+      "image": "Adana_Speisekarte_230504_web_pages-to-jpg-0003.jpg",
+      "title": { 
+        "de": "Döner & Adana Kebaps", 
+        "tr": "Döner & Adana Kebapları", 
+        "en": "Doner & Adana Kebabs" 
+      },
+      "tags": ["doner", "adana_kebaps"]
+    },
+    {
+      "image": "Adana_Speisekarte_230504_web_pages-to-jpg-0004.jpg",
+      "title": { 
+        "de": "Vom Grill", 
+        "tr": "Izgaralar", 
+        "en": "From the Grill" 
+      },
+      "tags": ["grill"]
+    },
+    {
+      "image": "Adana_Speisekarte_230504_web_pages-to-jpg-0005.jpg",
+      "title": { 
+        "de": "Grillvariationen & Pide", 
+        "tr": "Izgara Çeşitleri & Pide", 
+        "en": "Grill Variations & Pide" 
+      },
+      "tags": ["grill_spezialitaten", "pide"]
+    },
+    {
+      "image": "Adana_Speisekarte_230504_web_pages-to-jpg-0006.jpg",
+      "title": { 
+        "de": "Adana Sultan Sofrası", 
+        "tr": "Adana Sultan Sofrası", 
+        "en": "Adana Sultan's Feast" 
+      },
+      "tags": ["grill_spezialitaten"]
+    },
+    {
+      "image": "Adana_Speisekarte_230504_web_pages-to-jpg-0007.jpg",
+      "title": { 
+        "de": "Kinder, Beilagen & Desserts", 
+        "tr": "Çocuk, Garnitür & Tatlılar", 
+        "en": "Kids, Sides & Desserts" 
+      },
+      "tags": ["desserts"]
+    },
+    {
+      "image": "Adana_Speisekarte_230504_web_pages-to-jpg-0008.jpg",
+      "title": { 
+        "de": "Rakı & Anisschnäpse", 
+        "tr": "Rakı & Anason", 
+        "en": "Raki & Anise" 
+      },
+      "tags": ["getranke"]
+    },
+    {
+      "image": "Adana_Speisekarte_230504_web_pages-to-jpg-0009.jpg",
+      "title": { 
+        "de": "Weine", 
+        "tr": "Şaraplar", 
+        "en": "Wines" 
+      },
+      "tags": ["getranke"]
+    },
+    {
+      "image": "Adana_Speisekarte_230504_web_pages-to-jpg-0010.jpg",
+      "title": { 
+        "de": "Softdrinks & Heissgetränke", 
+        "tr": "Alkolsüz & Sıcak İçecekler", 
+        "en": "Soft & Hot Drinks" 
+      },
+      "tags": ["getranke"]
+    },
+    {
+      "image": "Adana_Speisekarte_230504_web_pages-to-jpg-0011.jpg",
+      "title": { 
+        "de": "Biere & Spirituosen", 
+        "tr": "Bira & Alkollü İçkiler", 
+        "en": "Beers & Spirits" 
+      },
+      "tags": ["getranke"]
+    },
+    {
+      "image": "Adana_Speisekarte_230504_web_pages-to-jpg-0012.jpg",
+      "title": { 
+        "de": "Cocktails ohne Alkohol", 
+        "tr": "Alkolsüz Kokteyller", 
+        "en": "Non-Alcoholic Cocktails" 
+      },
+      "tags": ["getranke"]
+    },
+    {
+      "image": "Adana_Speisekarte_230504_web_pages-to-jpg-0013.jpg",
+      "title": { 
+        "de": "Cocktails mit Alkohol", 
+        "tr": "Alkollü Kokteyller", 
+        "en": "Alcoholic Cocktails" 
+      },
+      "tags": ["getranke"]
+    },
+    {
+      "image": "Adana_Speisekarte_230504_web_pages-to-jpg-0014.jpg",
+      "title": { 
+        "de": "Allergene & Informationen", 
+        "tr": "Alerjenler & Bilgiler", 
+        "en": "Allergens & Information" 
+      },
+      "tags": []
+    }
+  ],
+  "filters": [
+    {
+      "key": "alle",
+      "name": {
+        "de": "Alle Anzeigen",
+        "tr": "Tümünü Göster",
+        "en": "Show All"
+      }
+    },
+    {
+      "key": "suppen",
+      "name": {
+        "de": "Suppen",
+        "tr": "Çorbalar",
+        "en": "Soups"
+      }
+    },
+    {
+      "key": "salate",
+      "name": {
+        "de": "Salate",
+        "tr": "Salatalar",
+        "en": "Salads"
+      }
+    },
+    {
+      "key": "vorspeisen",
+      "name": {
+        "de": "Vorspeisen",
+        "tr": "Mezeler",
+        "en": "Appetizers"
+      }
+    },
+    {
+      "key": "doner_kebaps",
+      "name": {
+        "de": "Döner & Kebaps",
+        "tr": "Döner & Kebaplar",
+        "en": "Doner & Kebabs"
+      }
+    },
+    {
+      "key": "grill",
+      "name": {
+        "de": "Vom Grill",
+        "tr": "Izgaralar",
+        "en": "From the Grill"
+      }
+    },
+    {
+      "key": "pide",
+      "name": {
+        "de": "Pide",
+        "tr": "Pide",
+        "en": "Pide"
+      }
+    },
+    {
+      "key": "desserts",
+      "name": {
+        "de": "Desserts",
+        "tr": "Tatlılar",
+        "en": "Desserts"
+      }
+    },
+    {
+      "key": "getranke",
+      "name": {
+        "de": "Getränke",
+        "tr": "İçecekler",
+        "en": "Beverages"
+      }
+    }
+  ]
+}

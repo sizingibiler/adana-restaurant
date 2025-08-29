@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie - Adana Ocakbaşı</title>
+    <link rel="stylesheet" href="assets/css/premium-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+    <style>
+        .gallery-hero {
+            padding: 120px 0 60px;
+            background: linear-gradient(135deg, var(--color-charcoal) 0%, var(--color-dark-grey) 100%);
+            text-align: center;
+        }
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 3rem 0;
+            flex-wrap: wrap;
+        }
+        .filter-btn {
+            padding: 0.8rem 2rem;
+            background: transparent;
+            border: 2px solid var(--color-spiced-gold);
+            color: var(--color-spiced-gold);
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--fire-gradient);
+            color: var(--white);
+            border-color: var(--color-terracotta);
+            transform: translateY(-2px);
+            box-shadow: var(--gold-glow);
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 3rem 0;
+        }
+        .gallery-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 20px;
+            cursor: pointer;
+            aspect-ratio: 1;
+            background: var(--color-dark-grey);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .gallery-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: var(--fire-glow);
+        }
+        .gallery-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        .gallery-card:hover img {
+            transform: scale(1.15);
+        }
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        .gallery-card:hover .gallery-overlay {
+            opacity: 1;
+        }
+        .zoom-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gold-gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-charcoal);
+            font-size: 1.5rem;
+            transform: scale(0);
+            transition: transform 0.4s ease;
+        }
+        .gallery-card:hover .zoom-icon {
+            transform: scale(1);
+        }
+    </style>
+</head>
+<body>
+    <div class="loader" id="loader"><div class="spinner"></div></div>
+    
+    <nav class="premium-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Adana Ocakbaşı</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Startseite</a></li>
+                <li><a href="about.html" class="nav-link">Über Uns</a></li>
+                <li><a href="menu.html" class="nav-link">Speisekarte</a></li>
+                <li><a href="gallery.html" class="nav-link">Galerie</a></li>
+                <li><a href="contact.html" class="nav-link">Kontakt</a></li>
+            </ul>
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="de">DE</button>
+                <button class="lang-btn" data-lang="tr">TR</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+            </div>
+            <div class="mobile-menu-toggle">
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="gallery-hero">
+        <div class="container">
+            <h1 class="hero-title">Galerie</h1>
+            <p class="hero-subtitle">Eindrücke aus unserem Restaurant</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Alle</button>
+                <button class="filter-btn" data-filter="food">Speisen</button>
+                <button class="filter-btn" data-filter="restaurant">Restaurant</button>
+                <button class="filter-btn" data-filter="team">Team</button>
+            </div>
+
+            <div class="gallery-grid" id="gallery-container">
+                <!-- Food Category -->
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/1_1280w.jpg" alt="Adana Kebab" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/2_1280w.jpg" alt="İçli Köfte" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/3_1280w.jpg" alt="Fırında Peynir" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/4_1280w.jpg" alt="Türkische Spezialitäten" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/5_1280w.jpg" alt="Meze Auswahl" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/6_1280w.jpg" alt="Grillgerichte" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/7_1280w.jpg" alt="Türkische Köstlichkeiten" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/8_1280w.jpg" alt="Authentische Gerichte" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/9_1280w.jpg" alt="Fleischgerichte" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/12_1280w.jpg" alt="Mix Grill" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/13_1280w.jpg" alt="Kebab Variationen" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/14_1280w.jpg" alt="Vorspeisen" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/15_1280w.jpg" alt="Türkische Küche" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/16_1280w.jpg" alt="Grill Spezialitäten" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/17_1280w.jpg" alt="Köfte Variationen" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/18_1280w.jpg" alt="Lammgerichte" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/19_1280w.jpg" alt="Türkische Delikatessen" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/20_1280w.jpg" alt="Orientalische Küche" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/21_1280w.jpg" alt="Fleisch vom Grill" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/22_1280w.jpg" alt="Traditionelle Gerichte" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/23_1280w.jpg" alt="Adana Spezialitäten" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/24_1280w.jpg" alt="Türkische Appetizer" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/25_1280w.jpg" alt="Gegrillte Köstlichkeiten" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/26_1280w.jpg" alt="Mediterrane Küche" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/27_1280w.jpg" alt="Hausgemachte Spezialitäten" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/28_1280w.jpg" alt="Orientalische Gerichte" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/29_1280w.jpg" alt="Frische Zutaten" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/30_1280w.jpg" alt="Kulinarische Vielfalt" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/31_1280w.jpg" alt="Premium Qualität" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/32_1280w.jpg" alt="Türkische Tradition" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/33_1280w.jpg" alt="Authentische Rezepte" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/34_1280w.jpg" alt="Holzkohle Grill" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="food">
+                    <img src="assets/images/optimized/35_1280w.jpg" alt="Köstliche Gerichte" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+
+                <!-- Restaurant Category -->
+                <div class="gallery-card animate-on-scroll" data-category="restaurant">
+                    <img src="assets/images/optimized/10_1280w.jpg" alt="Restaurant Interior" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="restaurant">
+                    <img src="assets/images/optimized/11_1280w.jpg" alt="Dining Area" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="restaurant">
+                    <img src="assets/images/optimized/36_1280w.jpg" alt="Restaurant Atmosphäre" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="restaurant">
+                    <img src="assets/images/optimized/37_1280w.jpg" alt="Gemütliches Ambiente" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="restaurant">
+                    <img src="assets/images/optimized/38_1280w.jpg" alt="Innenbereich" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="restaurant">
+                    <img src="assets/images/optimized/39_1280w.jpg" alt="Sitzbereich" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="restaurant">
+                    <img src="assets/images/optimized/40_1280w.jpg" alt="Restaurant Design" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="restaurant">
+                    <img src="assets/images/optimized/41_1280w.jpg" alt="Orientalische Dekoration" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="restaurant">
+                    <img src="assets/images/optimized/42_1280w.jpg" alt="Traditionelle Einrichtung" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="restaurant">
+                    <img src="assets/images/optimized/43_1280w.jpg" alt="Warme Atmosphäre" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                
+                <!-- Special Named Images -->
+                <div class="gallery-card animate-on-scroll" data-category="restaurant">
+                    <img src="assets/images/optimized/Ana Sayfa Hero Görseli_1280w.jpg" alt="Hero Bild" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="restaurant">
+                    <img src="assets/images/optimized/Hakkımızda Sayfası İçin Mekan Atmosferi Görseli_1280w.jpg" alt="Restaurant Atmosphäre" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="restaurant">
+                    <img src="assets/images/optimized/about_2_a192f6da57_1280w.jpg" alt="Über Uns" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+                <div class="gallery-card animate-on-scroll" data-category="restaurant">
+                    <img src="assets/images/optimized/Adsiz-tasarim-1-1_1280w.jpg" alt="Restaurant Design" loading="lazy">
+                    <div class="gallery-overlay"><div class="zoom-icon"><i class="fas fa-search-plus"></i></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="premium-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Adana Ocakbaşı</h3>
+                <p>Premium türkische Küche seit 2010</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Öffnungszeiten</h3>
+                <ul>
+                    <li>Mo-Do: 11:00 - 00:00</li>
+                    <li>Fr-Sa: 11:00 - 02:00</li>
+                    <li>So: 11:00 - 00:00</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Kontakt</h3>
+                <ul>
+                    <li>📍 G2 3-4, 68159 Mannheim</li>
+                    <li>📞 +49 (621) 401 646 46</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Adana Ocakbaşı. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+    <div class="scroll-to-top" id="scrollTop"><i class="fas fa-arrow-up"></i></div>
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close">&times;</span>
+            <img src="" alt="Lightbox Image" id="lightboxImage">
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        window.addEventListener('load', () => {
+            setTimeout(() => document.getElementById('loader').classList.add('hidden'), 500);
+        });
+
+        // Filter functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const galleryCards = document.querySelectorAll('.gallery-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filter = btn.dataset.filter;
+                
+                galleryCards.forEach(card => {
+                    if (filter === 'all' || card.dataset.category === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Lightbox
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImage = document.getElementById('lightboxImage');
+        
+        galleryCards.forEach(card => {
+            card.addEventListener('click', () => {
+                const img = card.querySelector('img');
+                lightboxImage.src = img.src;
+                lightbox.classList.add('active');
+            });
+        });
+
+        document.querySelector('.lightbox-close')?.addEventListener('click', () => {
+            lightbox.classList.remove('active');
+        });
+
+        // Animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('animated');
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+
+        // Scroll to top
+        const scrollTopBtn = document.getElementById('scrollTop');
+        window.addEventListener('scroll', () => {
+            scrollTopBtn.classList.toggle('visible', window.pageYOffset > 300);
+        });
+        scrollTopBtn?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    </script>
+</body>
+</html>

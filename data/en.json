@@ -1,0 +1,113 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "menu": "Menu",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "reservation": "Reservation"
+  },
+  "hero": {
+    "title": "CULINARY EXCELLENCE AT ITS FINEST",
+    "subtitle": "Enjoy authentic Turkish specialties in the heart of Mannheim.",
+    "button": "Make a Reservation"
+  },
+  "about": {
+    "title": "About Us",
+    "heading": "We know that taste and happiness are no coincidence",
+    "text": "That's why each of our dishes is prepared with the utmost care and presented uniquely. Whether it's for lunch, a special dinner, or your next dinner party, every meal with us becomes an experience. Let us pamper you in an exclusive and cozy ambiance and look forward to the culinary specialties from Adana. We look forward to welcoming you, Your Adana Ocakbaşı Team.",
+    "readmore": "Read More"
+  },
+  "features": {
+    "title": "Our Features",
+    "items": {
+      "quality": {
+        "title": "Premium Quality",
+        "desc": "100% Halal-certified meat and organic products"
+      },
+      "atmosphere": {
+        "title": "Unique Atmosphere",
+        "desc": "Modern elegance meets Turkish tradition"
+      },
+      "service": {
+        "title": "First-Class Service",
+        "desc": "Our team ensures your perfect experience"
+      }
+    }
+  },
+  "menu_preview": {
+    "title": "Our Specialties",
+    "subtitle": "A selection of our most popular dishes",
+    "view_full": "View Full Menu"
+  },
+  "testimonials": {
+    "title": "What Our Guests Say",
+    "items": [
+      {
+        "text": "The best Turkish restaurant in Mannheim! Authentic flavors and excellent service.",
+        "author": "John Smith",
+        "rating": 5
+      },
+      {
+        "text": "The Adana kebabs are incredible! Every visit is a culinary experience.",
+        "author": "Emma Johnson",
+        "rating": 5
+      },
+      {
+        "text": "Fantastic atmosphere and delicious food. Highly recommended!",
+        "author": "David Brown",
+        "rating": 5
+      }
+    ]
+  },
+  "gallery_preview": {
+    "title": "Impressions from Our Restaurant",
+    "view_all": "View All Images"
+  },
+  "contact": {
+    "title": "Contact & Opening Hours",
+    "address_label": "Address",
+    "address": "G2 3-4, 68159 Mannheim, Germany",
+    "phone_label": "Phone",
+    "phone": "+49 (621) - 401 646 46",
+    "email_label": "Email",
+    "email": "info@adana-restaurant.de",
+    "hours_label": "Opening Hours",
+    "hours": {
+      "monday": "Monday - Thursday",
+      "monday_time": "11:00 AM - 12:00 AM",
+      "friday": "Friday - Saturday",
+      "friday_time": "11:00 AM - 02:00 AM",
+      "sunday": "Sunday",
+      "sunday_time": "11:00 AM - 12:00 AM"
+    },
+    "form": {
+      "name": "Your Name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Your Message",
+      "send": "Send Message",
+      "subject": "Subject"
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "privacy": "Privacy Policy",
+    "imprint": "Imprint",
+    "followus": "Follow Us"
+  },
+  "menu_categories": {
+    "soups": "Soups",
+    "salads": "Salads",
+    "cold_appetizers": "Cold Appetizers",
+    "warm_appetizers": "Warm Appetizers",
+    "doner": "Doner",
+    "adana_kebabs": "Adana Kebabs",
+    "grills": "Grills",
+    "pides": "Pide & Lahmacun",
+    "desserts": "Desserts",
+    "beverages": "Beverages"
+  },
+  "download_menu": "Download Menu as PDF"
+}
+
