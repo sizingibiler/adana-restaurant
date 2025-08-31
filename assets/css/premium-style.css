@@ -964,7 +964,7 @@ p {
 
 @media (max-width: 768px) {
   /* Global mobile spacing */
-  .nav-container { padding: 0.8rem 1rem; }
+  .nav-container { padding: 0.8rem 1rem; position: relative; }
   .logo { font-size: 1.6rem; }
   .container { padding: 0 1rem; }
   .section { padding: 60px 0; }
@@ -972,6 +972,11 @@ p {
   .mobile-menu-toggle {
     display: flex;
   }
+  
+  /* Hide language switcher in the fixed header to avoid crowding; it will be moved into the slide-out menu via JS */
+  .nav-container > .language-switcher { display: none; }
+  /* Ensure it's visible when placed inside the slide-out menu */
+  .nav-menu .language-switcher { display: flex; }
   
   .nav-menu {
     position: fixed;
@@ -1411,6 +1416,9 @@ span, li, a, div, label, td, th {
   .nav-link:hover {
     background: rgba(185, 67, 30, 0.1) !important;
   }
+  
+  /* Keep hamburger visible by giving it priority on the right */
+  .mobile-menu-toggle { margin-left: auto; }
 }
 
 /* Specials Section Enhancement */

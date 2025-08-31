@@ -334,6 +334,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const mobileToggle = document.querySelector('.mobile-menu-toggle');
     const navMenu = document.querySelector('.nav-menu');
     const navBar = document.querySelector('.premium-nav');
+    const navContainer = document.querySelector('.nav-container');
+    const languageSwitcher = document.querySelector('.language-switcher');
     
     // Dynamically position mobile nav based on actual nav height
     function updateNavMenuPosition() {
@@ -354,6 +356,22 @@ document.addEventListener('DOMContentLoaded', () => {
             navMenu.classList.remove('active');
         }
     }
+
+    // Move language switcher into the slide-out menu on mobile to free space for the hamburger
+    function relocateLanguageSwitcher() {
+        if (!languageSwitcher || !navMenu || !navContainer) return;
+        const isMobile = window.matchMedia('(max-width: 768px)').matches;
+        if (isMobile) {
+            if (!navMenu.contains(languageSwitcher)) {
+                navMenu.appendChild(languageSwitcher);
+            }
+        } else {
+            if (!navContainer.contains(languageSwitcher)) {
+                // Place it just before the hamburger button so layout stays tidy
+                navContainer.insertBefore(languageSwitcher, mobileToggle || null);
+            }
+        }
+    }
     
     console.log('Mobile toggle element:', mobileToggle);
     console.log('Nav menu element:', navMenu);
@@ -363,12 +381,22 @@ document.addEventListener('DOMContentLoaded', () => {
         
         // Initial position and on resize
         updateNavMenuPosition();
-        window.addEventListener('resize', updateNavMenuPosition);
-        window.addEventListener('orientationchange', updateNavMenuPosition);
+        relocateLanguageSwitcher();
+        window.addEventListener('resize', () => { 
+            updateNavMenuPosition();
+            relocateLanguageSwitcher();
+        });
+        window.addEventListener('orientationchange', () => { 
+            updateNavMenuPosition();
+            relocateLanguageSwitcher();
+        });
 
         // Also run after fonts load which can affect nav height
         if (document.fonts && document.fonts.ready) {
-            document.fonts.ready.then(updateNavMenuPosition).catch(() => {});
+            document.fonts.ready.then(() => {
+                updateNavMenuPosition();
+                relocateLanguageSwitcher();
+            }).catch(() => {});
         }
         
         mobileToggle.addEventListener('click', (e) => {
